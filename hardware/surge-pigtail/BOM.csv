@@ -1,0 +1,8 @@
+ref,value,description,notes,verify
+GDT,90 V,"Gas discharge tube, 2-electrode, 5 mm lead pitch","Bourns 2026/2027 is the usual family. Confirm exact PN and pitch.",VERIFY PN
+D1,--,"Small-signal diode","1N4148 or BAV99. Anti-parallel with D2.",confirm stock
+D2,--,"Small-signal diode","Reverse-parallel with D1.",confirm stock
+J1,SMA/BNC,"Bulkhead connector, female","Match whatever the TinyFilter connector choice is.",match filter
+J2,SMA/BNC,"Bulkhead connector, female","Match whatever the TinyFilter connector choice is.",match filter
+BOX,--,"Small tinplate or diecast enclosure","Any tin that both connectors fit. Shielding is not critical here.",--
+ALT,--,"Commercial inline coax surge arrestor","Buy path -- replaces GDT + J1 + J2 + BOX. Covers static only, not in-band.",optional

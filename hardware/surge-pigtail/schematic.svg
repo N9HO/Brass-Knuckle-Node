@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="360" viewBox="0 0 620 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="620" height="360" fill="#ffffff"/>
+
+  <text x="30" y="34" font-size="17" font-weight="bold" fill="#2b2b2b">Surge pigtail — the only DIY hardware in this project</text>
+  <text x="30" y="52" font-size="11.5" fill="#666">Goes between the antenna and the TinyFilter. Three components in a tin box.</text>
+
+  <!-- signal line -->
+  <line x1="80" y1="140" x2="540" y2="140" stroke="#8b1a1a" stroke-width="4"/>
+
+  <!-- connectors -->
+  <g>
+    <rect x="46" y="120" width="34" height="40" fill="#e8c96a" stroke="#8a6d1f" stroke-width="2" rx="3"/>
+    <text x="63" y="145" font-size="11" text-anchor="middle" font-weight="bold" fill="#333">J1</text>
+    <text x="63" y="180" font-size="10.5" text-anchor="middle" fill="#444">antenna</text>
+    <rect x="540" y="120" width="34" height="40" fill="#e8c96a" stroke="#8a6d1f" stroke-width="2" rx="3"/>
+    <text x="557" y="145" font-size="11" text-anchor="middle" font-weight="bold" fill="#333">J2</text>
+    <text x="557" y="180" font-size="10.5" text-anchor="middle" fill="#444">TinyFilter</text>
+  </g>
+
+  <!-- GDT -->
+  <g>
+    <line x1="190" y1="140" x2="190" y2="235" stroke="#8b1a1a" stroke-width="3"/>
+    <rect x="170" y="168" width="40" height="34" fill="#fff" stroke="#333" stroke-width="1.8" rx="3"/>
+    <line x1="176" y1="179" x2="204" y2="179" stroke="#333" stroke-width="1.6"/>
+    <line x1="176" y1="191" x2="204" y2="191" stroke="#333" stroke-width="1.6"/>
+    <circle cx="190" cy="185" r="2.2" fill="#333"/>
+    <text x="190" y="130" font-size="11" text-anchor="middle" font-weight="bold" fill="#333">GDT 90 V</text>
+    <text x="190" y="122" font-size="0" fill="#333"></text>
+  </g>
+
+  <!-- diode clamp -->
+  <g>
+    <line x1="410" y1="140" x2="410" y2="235" stroke="#8b1a1a" stroke-width="3"/>
+    <!-- D1 -->
+    <path d="M392,166 L392,186 L376,176 z" fill="#fff" stroke="#333" stroke-width="1.6"/>
+    <line x1="376" y1="166" x2="376" y2="186" stroke="#333" stroke-width="2"/>
+    <line x1="384" y1="150" x2="384" y2="166" stroke="#333" stroke-width="1.4"/>
+    <line x1="384" y1="186" x2="384" y2="202" stroke="#333" stroke-width="1.4"/>
+    <!-- D2 reversed -->
+    <path d="M428,166 L428,186 L444,176 z" fill="#fff" stroke="#333" stroke-width="1.6"/>
+    <line x1="444" y1="166" x2="444" y2="186" stroke="#333" stroke-width="2"/>
+    <line x1="436" y1="150" x2="436" y2="166" stroke="#333" stroke-width="1.4"/>
+    <line x1="436" y1="186" x2="436" y2="202" stroke="#333" stroke-width="1.4"/>
+    <line x1="384" y1="150" x2="436" y2="150" stroke="#333" stroke-width="1.4"/>
+    <line x1="384" y1="202" x2="436" y2="202" stroke="#333" stroke-width="1.4"/>
+    <text x="410" y="130" font-size="11" text-anchor="middle" font-weight="bold" fill="#333">D1 / D2 clamp</text>
+  </g>
+
+  <!-- ground -->
+  <line x1="150" y1="235" x2="450" y2="235" stroke="#444" stroke-width="2.5"/>
+  <g stroke="#444" stroke-width="2.5">
+    <line x1="290" y1="235" x2="290" y2="248"/>
+    <line x1="274" y1="248" x2="306" y2="248"/>
+    <line x1="280" y1="255" x2="300" y2="255"/>
+    <line x1="286" y1="262" x2="294" y2="262"/>
+  </g>
+  <text x="330" y="252" font-size="10" fill="#666">enclosure wall = ground</text>
+
+  <!-- notes -->
+  <g font-size="11" fill="#333">
+    <text x="46" y="298" font-weight="bold">Why both parts, and in this order:</text>
+    <text x="46" y="315">· GDT handles static and lightning-adjacent energy. Slow, but it takes the big hit.</text>
+    <text x="46" y="330">· Diodes handle what the TinyFilter passes: in-band 2 m energy from a co-located transmitter.</text>
+    <text x="46" y="345">· The bandpass protects you at HF; nothing protects you in-band except this clamp.</text>
+  </g>
+</svg>

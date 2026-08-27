@@ -48,10 +48,13 @@ which lands straight on system noise figure. Filter into a bare dongle is about
 | `docs/node-bom.md` | Parts list and suppliers |
 | `hardware/surge-pigtail/` | The one DIY module |
 | `analysis/` | The modelling behind the decisions, runnable |
+| `software/` | What the node needs from skimmer software — the software itself is external |
 
 ## Cost
 
-Roughly $150–200 per node in hardware, plus a CW Skimmer license.
+Roughly $150–200 per node in hardware, plus a CW Skimmer license. An open
+replacement for the closed software chain is being developed independently —
+`software/README.md` records what it has to satisfy to run on these nodes.
 
 That is higher than the ~$110–130 an all-DIY node would cost. The trade is that
 almost nothing has to be built, sourced, or tuned by the person deploying it, and
